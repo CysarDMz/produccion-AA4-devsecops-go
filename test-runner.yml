@@ -1,0 +1,17 @@
+name: Prueba del Runner
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch: # Te permite lanzarlo a mano con un botón
+
+jobs:
+  comprobar-conexion:
+    runs-on: self-hosted # Esta línea es la clave: se lo manda a TU servidor
+    steps:
+      - name: Comprobar que estoy en el servidor de bastionado
+        run: |
+          echo "¡Conexión exitosa!"
+          hostname
+          whoami
+          date
