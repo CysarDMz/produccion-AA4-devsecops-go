@@ -63,7 +63,7 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/${{ github.repository_owner }}/produccion-aa4-devsecops-go:${{ steps.meta.outputs.tag }}
+          tags: ghcr.io/cysardmz/produccion-aa4-devsecops-go:${{ steps.meta.outputs.tag }}
 
   # 3. DESPLIEGUE EN TU SERVIDOR (Corre en tu Self-Hosted Runner)
   deploy:
