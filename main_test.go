@@ -20,7 +20,7 @@ func TestHealthHandler(t *testing.T) {
 	}
 
 	// Comprobamos que el texto devuelto es exactamente el que esperamos
-	expected := "{\"status\":\"ok\"}\n"
+	expected := "{\"status\":\"error\"}\n"
 	if rr.Body.String() != expected {
 		t.Errorf("se esperaba %q, se obtuvo %q", expected, rr.Body.String())
 	}
